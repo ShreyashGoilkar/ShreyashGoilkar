@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Shreyash Goilkar 👋
 
-<!--
-**ShreyashGoilkar/ShreyashGoilkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**First Year IT Student** | Building projects & learning every day
 
-Here are some ideas to get you started:
+I'm currently pursuing Information Technology and focusing on web development.  
+I enjoy turning ideas into clean, functional applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Currently Learning
+- TypeScript & Modern JavaScript
+- React / Next.js
+- Tailwind CSS
+- Basic backend concepts
+
+### 🚀 Projects I've Built
+- **[MindfullMinutes](https://github.com/ShreyashGoilkar/MindfullMinutes)** – Daily micro-habit tracker + ambient soundboard
+- **[DevStudio](https://github.com/ShreyashGoilkar/DevStudio)** – Interactive project showcase with live previews
+- **[MediTrack](https://github.com/ShreyashGoilkar/MediTrack)** – Hospital biomedical equipment maintenance tracker
+- **[LaxmiPrintArt](https://github.com/ShreyashGoilkar/LaxmiPrintArt)** – Business website for a printing & stationery store
+
+### 🔗 Connect with me
+- LinkedIn → [Your LinkedIn Link]
+- Instagram → [Your Instagram Link]
+
+---
+
+⭐️ From [ShreyashGoilkar](https://github.com/ShreyashGoilkar)
