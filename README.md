@@ -18,7 +18,7 @@ I enjoy turning ideas into clean, functional applications.
 - **[LaxmiPrintArt](https://github.com/ShreyashGoilkar/LaxmiPrintArt)** – Business website for a printing & stationery store
 
 ### 🔗 Connect with me
-- LinkedIn → (linkedin.com/in/shreyash-goilkar-7a8234334)
+- LinkedIn → (www.linkedin.com/in/shreyash-goilkar-7a8234334)
 - Instagram → (https://www.instagram.com/shreyash.goilkar/)
 
 ---
